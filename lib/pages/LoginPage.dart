@@ -58,9 +58,18 @@ class _Loginpagestate extends State<Loginpage> {
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           mainAxisSize: MainAxisSize.max,
           crossAxisAlignment: CrossAxisAlignment.center,
-          children: [_emailFormField()],
+          children: [_emailFormField(),_passwordFormField(),_registerPageLink()],
           
         ),
+      ),
+    );
+  }
+  Widget _passwordFormField() {
+    return TextFormField( 
+      decoration: const InputDecoration(
+        hintText: 'Password',
+        border: OutlineInputBorder(),
+
       ),
     );
   }
@@ -75,7 +84,7 @@ Widget _emailFormField() {
   }
   Widget _loginButton() {
     return MaterialButton(
-      onPressed: () {},
+      onPressed: _loginUser,
       minWidth: double.infinity,
       height: 50,
       color: Colors.red,
@@ -88,5 +97,23 @@ Widget _emailFormField() {
         ),
       ),
     );
+  }
+  Widget _registerPageLink() {
+    return GestureDetector(
+      onTap: () => Navigator.pushNamed(context, '/signup'),
+      child: const Text(
+        'Don\'t have an account? Register',
+        style: TextStyle(
+          color: Color.fromARGB(158, 0, 0, 0),
+          fontSize: 16,
+        ),
+      ),
+    );
+   
+  }
+  void _loginUser() {
+    if(_loginFormKey.currentState!.validate()) {
+      _loginFormKey.currentState!.save();
+    }
   }
 }
