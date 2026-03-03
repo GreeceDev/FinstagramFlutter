@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "695489145208",
+    "project_id": "finstagramflutter-497f1",
+    "storage_bucket": "finstagramflutter-497f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695489145208:android:f1d7363a1d8523682b008d",
+        "android_client_info": {
+          "package_name": "com.example.finstagram"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsXEXG5RRxbuT7sGOtN3M4qDZ1MRa8Jpw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

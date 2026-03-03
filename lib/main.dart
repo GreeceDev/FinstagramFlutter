@@ -1,3 +1,4 @@
+import 'package:finstagram/pages/HomePage.dart';
 import 'package:finstagram/pages/SignUpPage.dart';
 import 'package:finstagram/pages/LoginPage.dart';
 import 'package:flutter/material.dart';
@@ -15,12 +16,13 @@ class MyApp extends StatelessWidget {
       title: 'Flutter Demo',
       theme: ThemeData(
 
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color.fromARGB(255, 48, 108, 30)),
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color.fromARGB(255, 209, 73, 10)),
       ),
-      initialRoute: '/login',
+      initialRoute: '/home',
       routes: {
         '/login': (context) => const Loginpage(),
         '/signup': (context) => const SignUpPage(),
+        '/home': (context) => HomePage()
       },);
   }
 }
